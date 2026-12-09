@@ -1,0 +1,239 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "IQ",
+  "name": "Iraq"
+ },
+ "at": "2026-12-09T19:34:11Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 203128,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 7957,
+   "bytes": 899793,
+   "south": 29.0167,
+   "north": 30.494
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 7101,
+   "bytes": 899762,
+   "south": 30.494,
+   "north": 30.6365
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 7066,
+   "bytes": 899759,
+   "south": 30.6365,
+   "north": 31.1678
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 6941,
+   "bytes": 899811,
+   "south": 31.1677,
+   "north": 31.8366
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 6697,
+   "bytes": 899748,
+   "south": 31.8365,
+   "north": 32.0031
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 6344,
+   "bytes": 899790,
+   "south": 32.003,
+   "north": 32.0593
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 7650,
+   "bytes": 899718,
+   "south": 32.0592,
+   "north": 32.489
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 6630,
+   "bytes": 899905,
+   "south": 32.4889,
+   "north": 32.5992
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 6242,
+   "bytes": 899866,
+   "south": 32.5991,
+   "north": 32.6635
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 7772,
+   "bytes": 899742,
+   "south": 32.6634,
+   "north": 33.2434
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 7896,
+   "bytes": 899754,
+   "south": 33.2433,
+   "north": 33.3026
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 7037,
+   "bytes": 899831,
+   "south": 33.3025,
+   "north": 33.3269
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 7013,
+   "bytes": 899840,
+   "south": 33.3269,
+   "north": 33.3628
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 6897,
+   "bytes": 899731,
+   "south": 33.3627,
+   "north": 33.3983
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 7079,
+   "bytes": 899799,
+   "south": 33.3982,
+   "north": 33.7352
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 8221,
+   "bytes": 899766,
+   "south": 33.7351,
+   "north": 34.6029
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 8411,
+   "bytes": 899721,
+   "south": 34.6029,
+   "north": 35.3155
+  },
+  {
+   "file": "places/part-0018.json",
+   "count": 7352,
+   "bytes": 899849,
+   "south": 35.3154,
+   "north": 35.4878
+  },
+  {
+   "file": "places/part-0019.json",
+   "count": 8444,
+   "bytes": 899774,
+   "south": 35.4877,
+   "north": 35.5777
+  },
+  {
+   "file": "places/part-0020.json",
+   "count": 9493,
+   "bytes": 899790,
+   "south": 35.5776,
+   "north": 36.0774
+  },
+  {
+   "file": "places/part-0021.json",
+   "count": 9186,
+   "bytes": 899768,
+   "south": 36.0773,
+   "north": 36.1827
+  },
+  {
+   "file": "places/part-0022.json",
+   "count": 9160,
+   "bytes": 899767,
+   "south": 36.1826,
+   "north": 36.2233
+  },
+  {
+   "file": "places/part-0023.json",
+   "count": 8788,
+   "bytes": 899824,
+   "south": 36.2232,
+   "north": 36.3472
+  },
+  {
+   "file": "places/part-0024.json",
+   "count": 7160,
+   "bytes": 899737,
+   "south": 36.3471,
+   "north": 36.4464
+  },
+  {
+   "file": "places/part-0025.json",
+   "count": 8236,
+   "bytes": 899802,
+   "south": 36.4463,
+   "north": 36.8405
+  },
+  {
+   "file": "places/part-0026.json",
+   "count": 8983,
+   "bytes": 899731,
+   "south": 36.8405,
+   "north": 37.1389
+  },
+  {
+   "file": "places/part-0027.json",
+   "count": 3372,
+   "bytes": 325677,
+   "south": 37.1389,
+   "north": 37.3842
+  }
+ ],
+ "bytes": 23720055,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 21952,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 7721,
+    "bytes": 899743,
+    "south": 29.0589,
+    "north": 34.0212
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 7938,
+    "bytes": 899746,
+    "south": 34.0212,
+    "north": 35.7862
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 6293,
+    "bytes": 644065,
+    "south": 35.7862,
+    "north": 37.3686
+   }
+  ],
+  "bytes": 2443554
+ },
+ "repository": "civic-perks-osm-iq",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
