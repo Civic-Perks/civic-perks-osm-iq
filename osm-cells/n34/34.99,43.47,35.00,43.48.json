@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.99,"west":43.47,"north":35,"east":43.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6618940286",34.99524,43.47366,"شركة رحله البرق","amenity/bus_station"],["way/289539253",34.99741,43.47928,"","man_made/pipeline"]]}

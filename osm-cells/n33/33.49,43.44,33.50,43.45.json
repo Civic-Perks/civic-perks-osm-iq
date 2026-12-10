@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.49,"west":43.44,"north":33.5,"east":43.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/359608802",33.49151,43.44688,"Military Checkpoint","landuse/military"],["node/3642859939",33.49152,43.44674,"","amenity/police"]]}

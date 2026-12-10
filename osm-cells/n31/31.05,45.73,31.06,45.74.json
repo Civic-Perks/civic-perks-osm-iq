@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.05,"west":45.73,"north":31.06,"east":45.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5240193621",31.05261,45.73254,"","amenity/payment_terminal"],["node/4739227422",31.05292,45.73235,"","tourism/camp_site"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.93,"west":44.18,"north":32.94,"east":44.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3578372334",32.93771,44.18763,"","amenity/police"],["way/352061942",32.93887,44.18863,"Military Base","landuse/military"]]}

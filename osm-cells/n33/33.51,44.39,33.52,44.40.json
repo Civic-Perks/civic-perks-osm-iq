@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.51,"west":44.39,"north":33.52,"east":44.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4512023395",33.51573,44.39175,"مستشفى الشهيد ضاري الفياظ","amenity/hospital"],["way/1322105738",33.51945,44.39179,"","amenity/police"]]}
