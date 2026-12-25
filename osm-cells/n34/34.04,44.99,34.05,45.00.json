@@ -1,1 +1,1 @@
-{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.04,"west":44.99,"north":34.05,"east":45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":1,"places":[["way/400152554",34.04961,44.99105,"","amenity/school"]]}
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.04,"west":44.99,"north":34.05,"east":45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":1,"places":[["way/400152554",34.0496,44.99104,"","amenity/school"]]}

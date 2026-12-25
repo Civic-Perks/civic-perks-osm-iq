@@ -4,8 +4,9 @@ The named places and the cities of **Iraq** (IQ), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 203,128 places in 27 part(s) of this repository
-- 21,952 cities, towns, villages and hamlets in 3 file(s) under `cities/`
+- 203,671 places in 27 part(s) of this repository
+- 21,957 cities, towns, villages and hamlets in 3 file(s) under `cities/`
+- 1,409 transport stops and 34 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **55 cities**, **418 towns** and 21,479 smaller settlements, 21,952 rows in all:
+The cities and towns this repository names — **55 cities**, **419 towns** and 21,483 smaller settlements, 21,957 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -47,7 +48,7 @@ The cities and towns this repository names — **55 cities**, **418 towns** and 
 | المشخاب | city | 31.8047 | 44.4906 |
 | المقدادیة | city | 33.9724 | 44.9276 |
 | الموصل | city | 36.3416 | 43.1291 |
-| الناصرية | city | 31.0440 | 46.2399 |
+| الناصرية | city | 31.0435 | 46.2396 |
 | النجف | city | 32.0010 | 44.3300 |
 | النيل | city | 32.5412 | 44.5459 |
 | الهندية | city | 32.5432 | 44.2220 |
@@ -125,6 +126,7 @@ The cities and towns this repository names — **55 cities**, **418 towns** and 
 | الحمزة | town | 31.7233 | 44.9771 |
 | الحمـّار | town | 30.9580 | 46.8471 |
 | الحود | town | 35.8690 | 43.3003 |
+| الحويجة | town | 32.9173 | 44.1840 |
 | الحويجة | town | 35.3233 | 43.7824 |
 | الحي | town | 32.1712 | 46.0476 |
 | الحيدرية | town | 32.3215 | 44.2709 |
@@ -276,7 +278,6 @@ The cities and towns this repository names — **55 cities**, **418 towns** and 
 | تەوێڵە | town | 35.1994 | 46.1861 |
 | تەکیەی جەباری | town | 35.3494 | 44.7995 |
 | تەکیەی کاکەمەند | town | 35.6258 | 44.9597 |
-| جرف الصخر | town | 32.8681 | 44.2159 |
 | جسان | town | 32.9696 | 45.8715 |
 | جلولاء | town | 34.2738 | 45.1667 |
 | جەبارە | town | 34.5944 | 44.9290 |
@@ -377,6 +378,7 @@ The cities and towns this repository names — **55 cities**, **418 towns** and 
 | شیلادزێ | town | 37.0341 | 43.7749 |
 | شێخ تەوێڵ | town | 35.0193 | 45.4599 |
 | شێروان مەزن | town | 36.9816 | 44.2047 |
+| شێلادزێ | town | 37.0300 | 43.7846 |
 | شەقڵاوە | town | 36.4000 | 44.3368 |
 | شەمامک | town | 36.0285 | 43.9210 |
 | طلحة | town | 30.9672 | 47.3972 |
@@ -419,6 +421,7 @@ The cities and towns this repository names — **55 cities**, **418 towns** and 
 | مانگێشک | town | 37.0376 | 43.0954 |
 | ماوەت | town | 35.9022 | 45.4141 |
 | مدينة الجواهري السكنية | town | 33.3149 | 43.9624 |
+| مدينة القادسية | town | 32.9039 | 44.1746 |
 | مدينة امباير السكنيه | town | 30.9914 | 46.1377 |
 | مفرق زنكورة | town | 33.4679 | 43.1768 |
 | مندلي | town | 33.7465 | 45.5522 |
@@ -439,7 +442,6 @@ The cities and towns this repository names — **55 cities**, **418 towns** and 
 | ناحية سومر | town | 32.1446 | 45.0082 |
 | ناحية ميسلون | town | 31.8119 | 45.8966 |
 | ناحية واسط القديمة | town | 32.3125 | 46.2498 |
-| ناحیا شێلادزێ | town | 37.0300 | 43.7846 |
 | ناحیة السیبة | town | 30.3254 | 48.2512 |
 | ناڵپارێز | town | 35.5769 | 45.8544 |
 | نفر | town | 32.0535 | 45.1414 |
